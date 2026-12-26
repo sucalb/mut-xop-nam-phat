@@ -29,7 +29,7 @@ h1, h2, h3 { color: var(--ink); line-height: 1.25; }
 
 /* Thanh trên + header */
 .topbar { background: var(--brand-d); color: #d5e5ec; font-size: 13px; }
-.topbar .wrap { display: flex; justify-content: space-between; gap: 16px; padding: 7px 0; }
+.topbar .wrap { display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; }
 .topbar-r { display: flex; gap: 18px; }
 .topbar a { color: #fff; text-decoration: none; font-weight: 600; }
 .header { position: sticky; top: 0; z-index: 50; background: #fff; box-shadow: 0 1px 0 var(--line); }
@@ -207,7 +207,7 @@ h1, h2, h3 { color: var(--ink); line-height: 1.25; }
 .pd-img img { width: 100%; aspect-ratio: 1; object-fit: cover; }
 .pd-cat { display: inline-block; padding: 5px 12px; border-radius: 999px; background: var(--soft); color: var(--brand); font-size: 13px; font-weight: 600; text-decoration: none; }
 .pd h1 { margin: 12px 0 18px; font-size: clamp(24px, 2.6vw, 34px); font-weight: 800; }
-.pd-price { display: flex; align-items: baseline; flex-wrap: wrap; gap: 12px; padding: 14px 18px; margin-bottom: 20px; background: var(--soft); border-left: 4px solid var(--brand); border-radius: 0 var(--r) var(--r) 0; }
+.pd-price { display: flex; align-items: baseline; flex-wrap: wrap; gap: 12px; padding: 14px 18px; margin-bottom: 20px; background: var(--soft); border: 1px solid var(--line); border-radius: var(--r); }
 .pd-price span { color: var(--muted); }
 .pd-price b { font-size: 22px; color: var(--ink); }
 .pd-price a { margin-left: auto; font-size: 22px; font-weight: 800; color: var(--brand); text-decoration: none; }
